@@ -1,0 +1,7 @@
+{
+  "name": "AI English Tutor",
+  "description": "An AI-powered chat assistant to help you practice your spoken English. Features voice input, text-to-speech with selectable voices, and conversational practice powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
